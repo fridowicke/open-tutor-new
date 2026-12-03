@@ -329,10 +329,11 @@ a:hover {
     .wrap > .dp-back,
     .wrap > .rq-back,
     .wrap > .back {
+        --back-shift: clamp(0px, calc((100vw - 1340px) / 2), 110px);
         position: absolute;
-        right: 100%;
+        right: calc(100% + var(--back-shift));
         width: max-content;
-        max-width: min(170px, calc((100vw - 1080px) / 2 - 16px));
+        max-width: min(170px, calc((100vw - 1080px) / 2 - 16px - var(--back-shift)));
         margin: 0 !important;
         line-height: 1.35;
         text-align: left;
@@ -341,6 +342,6 @@ a:hover {
     .sc > .rq-back,
     .evp > .back {
         top: 40px;
-        right: calc(100% + 28px);
+        right: calc(100% + 28px + var(--back-shift));
     }
 }
