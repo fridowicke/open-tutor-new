@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://open.tutor.new/sitemap.xml
+Sitemap: https://opentutor.ch/sitemap.xml
