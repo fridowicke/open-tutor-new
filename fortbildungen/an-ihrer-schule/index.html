@@ -436,8 +436,9 @@ body > main { flex: 1 0 auto; }
 .ft-links { display: flex; flex-wrap: wrap; gap: 6px 24px; font-size: 15px; }
 .ft-links a { color: var(--ink); text-decoration: none; }
 .ft-links a:hover, .ft-bottom a:hover { text-decoration: underline; }
-.colophon p.ft-desc { max-width: 46em; margin: 14px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--muted); }
-.ft-bottom { margin-top: 6px; font-size: 13.5px; color: var(--muted); }
+.ft-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; margin-top: 16px; font-size: 13.5px; color: var(--muted); }
+.ft-swiss { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); letter-spacing: 0.02em; white-space: nowrap; }
+.ft-flag { width: 14px; height: 14px; flex: none; }
 .ft-bottom a { color: var(--muted); text-decoration: none; }
 </style>    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://open.tutor.new/#website", "url": "https://open.tutor.new/", "name": "openTutor", "inLanguage": "de", "publisher": {"@id": "https://open.tutor.new/#organization"}}, {"@type": "Organization", "@id": "https://open.tutor.new/#organization", "name": "Sophia Labs GmbH", "url": "https://open.tutor.new/", "logo": "https://open.tutor.new/icon-512.png", "email": "friedrich@tutor.new", "address": {"@type": "PostalAddress", "streetAddress": "Schärenmoosstrasse 76", "postalCode": "8052", "addressLocality": "Zürich", "addressCountry": "CH"}, "taxID": "CHE-441.358.240"}, {"@type": "SoftwareApplication", "@id": "https://open.tutor.new/#software", "name": "openTutor", "description": "openTutor ist das quelloffene KI-Betriebssystem für Schulen: ein eigener KI-Tutor für jedes Kind, mit dem Material der Lehrperson, auf Servern in der Schweiz und der EU.", "url": "https://open.tutor.new/", "applicationCategory": "EducationalApplication", "operatingSystem": "Web, iOS, Android", "inLanguage": "de", "author": {"@id": "https://open.tutor.new/#organization"}, "publisher": {"@id": "https://open.tutor.new/#organization"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CHF", "description": "Die Software ist kostenlos. Bei uns gehostet zahlt die Schule die KI-Nutzung nach Verbrauch."}}, {"@type": "WebPage", "@id": "https://open.tutor.new/fortbildungen/an-ihrer-schule/#webpage", "url": "https://open.tutor.new/fortbildungen/an-ihrer-schule/", "name": "Fortbildung an Ihrer Schule – openTutor", "inLanguage": "de", "isPartOf": {"@id": "https://open.tutor.new/#website"}, "about": {"@id": "https://open.tutor.new/#software"}, "dateModified": "2026-11-30"}]}</script>
 </head>
@@ -475,8 +476,7 @@ body > main { flex: 1 0 auto; }
 <footer class="colophon">
     <div class="wrap">
         <div class="ft-top"><a class="ft-name" href="/"><svg class="ft-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="11.5" r="6.5" fill="#14a35a"/><path stroke="currentColor" d="M9 23c11 7 35 7 46 0M32 28.5V57" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg>openTutor</a><nav class="ft-links" aria-label="Fusszeile"><a href="/fortbildungen/">Fortbildungen</a><a href="/code/">Code</a><a href="/impressum/">Impressum</a><a href="/impressum/#datenschutz">Datenschutz</a></nav></div>
-        <p class="ft-desc">openTutor ist das quelloffene KI-Betriebssystem für Schulen: ein eigener KI-Tutor für jedes Kind, mit dem Material der Lehrperson, auf Servern in der Schweiz und der EU.</p>
-        <div class="ft-bottom">© 2026 Sophia Labs GmbH, Zürich · <a href="mailto:friedrich@tutor.new">friedrich@tutor.new</a></div>
+        <div class="ft-bottom"><span>© 2026 Sophia Labs GmbH, Zürich · <a href="mailto:friedrich@tutor.new">friedrich@tutor.new</a></span><span class="ft-swiss"><svg class="ft-flag" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="3" fill="#da291c"/><path fill="#fff" d="M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z"/></svg>Entwickelt in der Schweiz</span></div>
     </div>
 </footer>
 
