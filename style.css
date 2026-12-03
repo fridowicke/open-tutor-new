@@ -318,3 +318,29 @@ a:hover {
     margin: 0;
     line-height: 1.5;
 }
+
+/* Back links sit in the empty left margin, level with the page title,
+   on screens wide enough to have that margin; otherwise above the title. */
+@media (min-width: 1340px) {
+    .wrap:has(> .dp-back, > .rq-back, > .back) {
+        position: relative;
+    }
+
+    .wrap > .dp-back,
+    .wrap > .rq-back,
+    .wrap > .back {
+        position: absolute;
+        right: 100%;
+        width: max-content;
+        max-width: min(170px, calc((100vw - 1080px) / 2 - 16px));
+        margin: 0 !important;
+        line-height: 1.35;
+        text-align: left;
+    }
+
+    .sc > .rq-back,
+    .evp > .back {
+        top: 40px;
+        right: calc(100% + 28px);
+    }
+}
