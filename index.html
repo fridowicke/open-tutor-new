@@ -503,7 +503,9 @@
         .sbs-head p {
             max-width: 32em;
             margin: 0;
+            justify-self: end;
             font-size: 19px;
+            text-align: right;
         }
 
         #anpassen .sbs-head h2 { color: #12734a; }
@@ -802,6 +804,11 @@
                 gap: 10px;
             }
 
+            .sbs-head p {
+                justify-self: start;
+                text-align: left;
+            }
+
             .cards,
             .ops {
                 grid-template-columns: 1fr;
@@ -840,6 +847,10 @@
         .side-by-side > .wrap {
             padding-top: 60px;
             background: linear-gradient(var(--ink), var(--ink)) 28px 0 / calc(100% - 56px) 1px no-repeat;
+        }
+
+        #privacy > .wrap {
+            background: none;
         }
 
         .aud,
@@ -1184,7 +1195,6 @@
         }
 
         .qa-col {
-            border-bottom: 1px solid var(--rule);
         }
 
         .qa details {
@@ -1273,6 +1283,26 @@
             .qa-col:first-child {
                 border-bottom: 0;
             }
+        }
+    
+        /* Datenschutz: three seals, each a whole clickable block, centred. */
+        #privacy .sbs-head h2 { color: var(--ink); }
+        #privacy .sbs-head { margin-bottom: 10px; }
+        #privacy .pv a { padding-top: 34px; }
+        .pv { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--ink); }
+        .pv a { display: flex; flex-direction: column; align-items: center; padding: 14px 24px 34px; color: inherit; text-align: center; text-decoration: none; }
+        .pv-seal { display: block; width: 148px; height: 148px; margin: 0 0 20px; transition: transform 0.4s ease; }
+        .pv-ring { fill: #fff; stroke: var(--tone); stroke-width: 1.6; }
+        .pv-disc { fill: var(--tint); }
+        .pv-dot { fill: var(--tone); }
+        .pv-ring-text { font-family: var(--sans); font-size: 13.5px; font-weight: 700; fill: var(--tone); }
+        .pv strong { display: block; margin-bottom: 6px; font-family: var(--serif); font-weight: 400; font-size: 26px; line-height: 1.15; }
+        .pv small { display: block; max-width: 36ch; font-size: 15px; text-align: center; text-wrap: balance; line-height: 1.45; color: var(--muted); }
+        .pv a:hover .pv-seal { transform: rotate(-8deg) scale(1.03); }
+        .pv a:hover strong { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+        @media (max-width: 860px) {
+            .pv { grid-template-columns: 1fr; }
+            .pv a { padding: 28px 0; }
         }
     </style>
 
@@ -1454,7 +1484,7 @@ body > main { flex: 1 0 auto; }
                 <li>
                     <svg class="icon icon-safe" viewBox="0 0 48 48" aria-hidden="true"><circle class="tint" cx="24" cy="24" r="20"/><g class="glyph" transform="translate(7.8 7.8) scale(1.35)"><path class="ic-shield" d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path class="ic-tick" pathLength="1" d="M8.8 12.2l2.2 2.2 4.3-4.6"/></g></svg>
                     <h2>Privat &amp; sicher</h2>
-                    <p>Server in der Schweiz und der EU, nach DSG und DSGVO und höchsten <a href="/datenschutz/">Datenschutz</a>-Standards. Was von der KI kommt, ist gekennzeichnet, nach dem <a href="/ki-verordnung/">EU AI Act</a>.</p>
+                    <p>Server in der Schweiz und der EU, <a href="/dsgvo/">DSGVO-konform</a> und nach dem <a href="/ki-verordnung/">EU AI Act</a> gebaut, mit höchsten <a href="/datenschutz/">Datenschutz</a>-Standards.</p>
                 </li>
                 <li>
                     <svg class="icon icon-free" viewBox="0 0 48 48" aria-hidden="true"><circle class="tint" cx="24" cy="24" r="20"/><g class="glyph" transform="translate(7.8 7.8) scale(1.35)"><path class="ic-top" d="M4 8.5h15M15.5 5l3.5 3.5-3.5 3.5"/><path class="ic-bot" d="M20 15.5H5M8.5 12L5 15.5 8.5 19"/></g></svg>
@@ -1653,6 +1683,19 @@ body > main { flex: 1 0 auto; }
                     <details name="faq"><summary>Wie lange dauert die Einführung?</summary><p>Eine Klasse ist in einer Freistunde eingerichtet: Material hochladen, Codes verteilen, loslegen.</p></details>
                 </div>
             </div>
+        </div>
+    </section>
+    <section class="side-by-side" id="privacy">
+        <div class="wrap">
+            <div class="sbs-head">
+                <h2>Datenschutz</h2>
+                <p>Höchste Standards, aus eigenem Anspruch.</p>
+            </div>
+            <nav class="pv" aria-label="Datenschutz und Recht">
+                <a href="/datenschutz/"><svg class="pv-seal" viewBox="0 0 120 120" aria-hidden="true" style="--tone:#da291c;--tint:#fde3e0"><defs><path id="pv-c1" d="M16.5 60A43.5 43.5 0 1 1 103.5 60A43.5 43.5 0 1 1 16.5 60"/></defs><circle cx="60" cy="60" r="57.5" class="pv-ring"/><circle cx="60" cy="60" r="34" class="pv-disc"/><text class="pv-ring-text"><textPath href="#pv-c1" textLength="271" lengthAdjust="spacing">SCHWEIZER DATENSCHUTZ • CH • EU •</textPath></text><path d="M51 56v-5a9 9 0 0 1 18 0v5" fill="none" stroke="#da291c" stroke-width="3.6" stroke-linecap="round"/><rect x="45" y="55" width="30" height="24" rx="3.5" fill="#da291c"/><path fill="#fff" d="M57.5 59.5h5v5h5v5h-5v5h-5v-5h-5v-5h5z"/></svg><strong>Schweizer Qualität</strong><small>Unabhängig entwickelt in Zürich, mit höchsten Ansprüchen an Technik und Sicherheit, vom ersten Entwurf an.</small></a>
+                <a href="/dsgvo/"><svg class="pv-seal" viewBox="0 0 120 120" aria-hidden="true" style="--tone:#12734a;--tint:#d3efdf"><defs><path id="pv-c2" d="M16.5 60A43.5 43.5 0 1 1 103.5 60A43.5 43.5 0 1 1 16.5 60"/></defs><circle cx="60" cy="60" r="57.5" class="pv-ring"/><circle cx="60" cy="60" r="34" class="pv-disc"/><text class="pv-ring-text"><textPath href="#pv-c2" textLength="271" lengthAdjust="spacing">DSGVO-KONFORM • DSG-KONFORM • AVV •</textPath></text><g transform="translate(42 42) scale(1.5)"><path d="M12 2.5l8 3.2v5.8c0 4.9-3.4 8.8-8 10-4.6-1.2-8-5.1-8-10V5.7z" fill="#fff" stroke="#12734a" stroke-width="1.3" stroke-linejoin="round"/><path d="M8.6 12.2l2.4 2.4 4.6-5" fill="none" stroke="#12734a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g></svg><strong>DSGVO-konform</strong><small>Datenschutz steckt bei uns in der Architektur, nicht im Kleingedruckten. Die Schule behält jederzeit die Kontrolle.</small></a>
+                <a href="/ki-verordnung/"><svg class="pv-seal" viewBox="0 0 120 120" aria-hidden="true" style="--tone:#003399;--tint:#e1e7f7"><defs><path id="pv-c3" d="M16.5 60A43.5 43.5 0 1 1 103.5 60A43.5 43.5 0 1 1 16.5 60"/></defs><circle cx="60" cy="60" r="57.5" class="pv-ring"/><circle cx="60" cy="60" r="34" class="pv-disc"/><text class="pv-ring-text"><textPath href="#pv-c3" textLength="271" lengthAdjust="spacing">EU AI ACT • KI-VERORDNUNG • KONFORM •</textPath></text><rect x="41" y="47.5" width="38" height="25" rx="2.5" fill="#003399"/><g fill="#ffcc00"><polygon points="68.60,58.30 69.00,59.45 70.22,59.47 69.25,60.21 69.60,61.38 68.60,60.68 67.60,61.38 67.95,60.21 66.98,59.47 68.20,59.45"/><polygon points="67.45,62.60 67.85,63.75 69.06,63.77 68.09,64.51 68.45,65.68 67.45,64.98 66.45,65.68 66.80,64.51 65.83,63.77 67.05,63.75"/><polygon points="64.30,65.75 64.70,66.90 65.92,66.92 64.95,67.66 65.30,68.82 64.30,68.13 63.30,68.82 63.65,67.66 62.68,66.92 63.90,66.90"/><polygon points="60.00,66.90 60.40,68.05 61.62,68.07 60.65,68.81 61.00,69.98 60.00,69.28 59.00,69.98 59.35,68.81 58.38,68.07 59.60,68.05"/><polygon points="55.70,65.75 56.10,66.90 57.32,66.92 56.35,67.66 56.70,68.82 55.70,68.13 54.70,68.82 55.05,67.66 54.08,66.92 55.30,66.90"/><polygon points="52.55,62.60 52.95,63.75 54.17,63.77 53.20,64.51 53.55,65.68 52.55,64.98 51.55,65.68 51.91,64.51 50.94,63.77 52.15,63.75"/><polygon points="51.40,58.30 51.80,59.45 53.02,59.47 52.05,60.21 52.40,61.38 51.40,60.68 50.40,61.38 50.75,60.21 49.78,59.47 51.00,59.45"/><polygon points="52.55,54.00 52.95,55.15 54.17,55.17 53.20,55.91 53.55,57.08 52.55,56.38 51.55,57.08 51.91,55.91 50.94,55.17 52.15,55.15"/><polygon points="55.70,50.85 56.10,52.00 57.32,52.03 56.35,52.76 56.70,53.93 55.70,53.23 54.70,53.93 55.05,52.76 54.08,52.03 55.30,52.00"/><polygon points="60.00,49.70 60.40,50.85 61.62,50.87 60.65,51.61 61.00,52.78 60.00,52.08 59.00,52.78 59.35,51.61 58.38,50.87 59.60,50.85"/><polygon points="64.30,50.85 64.70,52.00 65.92,52.03 64.95,52.76 65.30,53.93 64.30,53.23 63.30,53.93 63.65,52.76 62.68,52.03 63.90,52.00"/><polygon points="67.45,54.00 67.85,55.15 69.06,55.17 68.09,55.91 68.45,57.08 67.45,56.38 66.45,57.08 66.80,55.91 65.83,55.17 67.05,55.15"/></g></svg><strong>AI-Act-konform</strong><small>Transparent, nachvollziehbar und mit offenem Quellcode. Die KI begleitet das Lernen, Noten gibt allein die Lehrperson.</small></a>
+            </nav>
         </div>
     </section>
 
