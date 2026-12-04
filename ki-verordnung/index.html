@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>EU AI Act – openTutor</title>
+    <meta name="description" content="openTutor und der EU AI Act: Noten der KI sind Vorschläge und zählen nicht, Noten gibt die Lehrperson. Was von der KI kommt, ist gekennzeichnet.">
+    <link rel="canonical" href="https://opentutor.ch/ki-verordnung/">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#ffffff">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="openTutor">
+    <meta property="og:locale" content="de_CH">
+    <meta property="og:url" content="https://opentutor.ch/ki-verordnung/">
+    <meta property="og:title" content="EU AI Act">
+    <meta property="og:description" content="openTutor und der EU AI Act: Noten der KI sind Vorschläge und zählen nicht, Noten gibt die Lehrperson. Was von der KI kommt, ist gekennzeichnet.">
+    <meta name="twitter:card" content="summary">
+    <link rel="preload" href="/fonts/Castoro-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/style.css?v=65901bc604">
+    <style>
+        /* AI Act fact sheet: four groups side by side, each with a two-tone icon and ruled terms,
+           a legal note, and a call to action for school leaders. */
+        .dp {
+            padding: 64px 0 88px;
+        }
+
+        .dp-back {
+            display: inline-block;
+            margin-bottom: 28px;
+            font-size: 15px;
+        }
+
+        .dp h1 {
+            margin: 0 0 14px;
+            font-family: var(--serif);
+            font-weight: 400;
+            font-size: clamp(40px, 5.4vw, 64px);
+            line-height: 1.05;
+            letter-spacing: -0.015em;
+        }
+
+        .dp-lead {
+            max-width: 34em;
+            margin: 0 0 48px;
+            font-size: 20px;
+        }
+
+        .dp-groups {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            border-top: 1px solid var(--ink);
+            border-bottom: 1px solid var(--ink);
+        }
+
+        .dp-group {
+            padding: 24px 22px 26px;
+        }
+
+        .dp-group:first-child {
+            padding-left: 0;
+        }
+
+        .dp-group:last-child {
+            padding-right: 0;
+        }
+
+        .dp-group + .dp-group {
+            border-left: 1px solid var(--rule);
+        }
+
+        .dp-icon {
+            display: block;
+            width: 76px;
+            height: 76px;
+            margin: 0 0 14px -6px;
+        }
+
+        .dp-icon .tint { fill: var(--tint); }
+        .dp-icon .glyph { fill: none; stroke: var(--tone); stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; }
+        .dp-blue { --tone: #2747c4; --tint: #dde5ff; }
+        .dp-green { --tone: #12734a; --tint: #d3efdf; }
+        .dp-orange { --tone: #c4521f; --tint: #fde0cd; }
+        .dp-purple { --tone: #7b4aa0; --tint: #efe3f7; }
+
+        .dp-group h2 {
+            margin: 0 0 12px;
+            font-family: var(--serif);
+            font-weight: 400;
+            font-size: 26px;
+            line-height: 1.15;
+        }
+
+        .dp-group dl {
+            margin: 0;
+        }
+
+        .dp-group dl div {
+            padding: 11px 0 12px;
+            border-top: 1px solid var(--rule);
+        }
+
+        .dp-group dt {
+            font-size: 12.5px;
+            font-weight: 650;
+            letter-spacing: 0.02em;
+            color: var(--muted);
+        }
+
+        .dp-group dd {
+            margin: 2px 0 0;
+            font-size: 17px;
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
+        .dp-group small {
+            display: block;
+            margin-top: 3px;
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 1.4;
+            color: var(--muted);
+        }
+
+        .dp-legal {
+            max-width: 46em;
+            margin: 18px 0 0;
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .dp-cta {
+            display: grid;
+            grid-template-columns: minmax(0, 1.4fr) auto;
+            gap: 24px 48px;
+            align-items: center;
+            margin-top: 56px;
+            padding: 30px 34px;
+            background: #d3efdf;
+        }
+
+        .dp-cta h2 {
+            margin: 0 0 8px;
+            font-family: var(--serif);
+            font-weight: 400;
+            font-size: 28px;
+            line-height: 1.15;
+        }
+
+        .dp-cta p {
+            margin: 0;
+            font-size: 16px;
+        }
+
+        .dp-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .btn {
+            padding: 12px 20px;
+            font-size: 15px;
+            font-weight: 650;
+            text-decoration: none;
+            border: 1.5px solid var(--ink);
+        }
+
+        .btn-primary {
+            color: #fff;
+            background: var(--ink);
+        }
+
+        .btn:hover {
+            color: #fff;
+            background: #2747c4;
+            border-color: #2747c4;
+        }
+
+        @media (max-width: 1000px) {
+            .dp-groups {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .dp-group:nth-child(3) {
+                padding-left: 0;
+                border-left: 0;
+            }
+
+            .dp-group:nth-child(2) {
+                padding-right: 0;
+            }
+
+            .dp-group:nth-child(n + 3) {
+                border-top: 1px solid var(--ink);
+            }
+        }
+
+        @media (max-width: 640px) {
+            .dp {
+                padding-top: 40px;
+            }
+
+            .dp-groups {
+                grid-template-columns: 1fr;
+            }
+
+            .dp-group,
+            .dp-group:nth-child(2),
+            .dp-group:nth-child(3) {
+                padding: 22px 0 24px;
+                border-left: 0;
+            }
+
+            .dp-group + .dp-group {
+                border-top: 1px solid var(--ink);
+                border-left: 0;
+            }
+
+            .dp-cta {
+                grid-template-columns: 1fr;
+                padding: 24px 22px;
+            }
+        }
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://opentutor.ch/#website", "url": "https://opentutor.ch/", "name": "openTutor", "inLanguage": "de", "publisher": {"@id": "https://opentutor.ch/#organization"}}, {"@type": "Organization", "@id": "https://opentutor.ch/#organization", "name": "Sophia Labs GmbH", "url": "https://opentutor.ch/", "logo": "https://opentutor.ch/icon-512.png", "email": "friedrich@tutor.new", "address": {"@type": "PostalAddress", "streetAddress": "Schärenmoosstrasse 76", "postalCode": "8052", "addressLocality": "Zürich", "addressCountry": "CH"}, "taxID": "CHE-441.358.240"}, {"@type": "SoftwareApplication", "@id": "https://opentutor.ch/#software", "name": "openTutor", "description": "openTutor ist das quelloffene KI-Betriebssystem für Schulen: ein eigener KI-Tutor für jedes Kind, mit dem Material der Lehrperson, auf Servern in der Schweiz und der EU.", "url": "https://opentutor.ch/", "applicationCategory": "EducationalApplication", "operatingSystem": "Web, iOS, Android", "inLanguage": "de", "author": {"@id": "https://opentutor.ch/#organization"}, "publisher": {"@id": "https://opentutor.ch/#organization"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CHF", "description": "Die Software ist kostenlos. Bei uns gehostet zahlt die Schule die KI-Nutzung nach Verbrauch."}}, {"@type": "WebPage", "@id": "https://opentutor.ch/ki-verordnung/#webpage", "url": "https://opentutor.ch/ki-verordnung/", "name": "EU AI Act – openTutor", "inLanguage": "de", "isPartOf": {"@id": "https://opentutor.ch/#website"}, "about": {"@id": "https://opentutor.ch/#software"}, "dateModified": "2026-12-04"}]}</script>
+<style>
+body { min-height: 100vh; display: flex; flex-direction: column; }
+body > main { flex: 1 0 auto; }
+.colophon { flex-shrink: 0; }
+.colophon .wrap { display: block; padding-top: 22px; padding-bottom: 40px; }
+.ft-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 28px; }
+.ft-name { margin-right: auto; font-family: var(--serif); font-size: 21px; color: var(--ink); text-decoration: none; white-space: nowrap; }
+.ft-mark { width: 0.95em; height: 0.95em; margin-right: 0.2em; vertical-align: -0.14em; }
+.ft-links { display: flex; flex-wrap: wrap; gap: 6px 24px; font-size: 15px; }
+.ft-links a { color: var(--ink); text-decoration: none; }
+.ft-links a:hover, .ft-bottom a:hover { text-decoration: underline; }
+.ft-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; margin-top: 16px; font-size: 13.5px; color: var(--muted); }
+.ft-swiss { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); letter-spacing: 0.02em; white-space: nowrap; }
+.ft-flag { width: 14px; height: 14px; flex: none; }
+.ft-bottom a { color: var(--muted); text-decoration: none; }
+</style></head>
+<body>
+
+<header class="masthead">
+    <div class="wrap">
+        <a class="wordmark" href="/"><svg class="wordmark-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="11.5" r="6.5" fill="#14a35a"/><path stroke="currentColor" d="M9 23c11 7 35 7 46 0M32 28.5V57" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg>openTutor</a>
+        <nav aria-label="Links">
+            <a href="/fortbildungen/">Fortbildungen</a>
+            <a href="/code/">Code</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="dp">
+        <div class="wrap">
+            <a class="dp-back" href="/">← Zurück zu openTutor</a>
+            <h1>openTutor und der EU&nbsp;AI&nbsp;Act</h1>
+            <p class="dp-lead">Die KI hilft beim Üben, was zählt, entscheidet die Lehrperson. Und man sieht immer, was von der KI kommt.</p>
+            <div class="dp-groups">
+                <article class="dp-group">
+                    <svg class="dp-icon dp-blue" viewBox="0 0 48 48" aria-hidden="true"><circle class="tint" cx="24" cy="24" r="20"/><g class="glyph" transform="translate(7.8 7.8) scale(1.35)"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20c0-3.9 3.1-7 7-7s7 3.1 7 7"/></g></svg>
+                    <h2>Die Lehrperson entscheidet</h2>
+                    <dl><div><dt>Noten</dt><dd>Vorschläge, die nicht zählen<small>Bei Quiz und Test schlägt die KI eine Note vor, damit Schüler:innen sehen, wo sie stehen. Noten der KI zählen nicht, Noten gibt die Lehrperson.</small></dd></div><div><dt>Feedback</dt><dd>Zum Üben<small>Die KI sagt, was schon gelingt und was noch fehlt. Was sie gibt, trägt ein kleines «KI».</small></dd></div><div><dt>Arbeitsplan</dt><dd>Die KI hat nicht das letzte Wort<small>Sagt die KI «noch nicht», können Schüler:innen trotzdem weiter, wir raten davon ab. Die Aufgabe bleibt offen, die Lehrperson sieht es und kann es zurücknehmen.</small></dd></div></dl>
+                </article>
+                <article class="dp-group">
+                    <svg class="dp-icon dp-green" viewBox="0 0 48 48" aria-hidden="true"><circle class="tint" cx="24" cy="24" r="20"/><g class="glyph" transform="translate(7.8 7.8) scale(1.35)"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></g></svg>
+                    <h2>Klar gekennzeichnet</h2>
+                    <dl><div><dt>Tutor</dt><dd>Sagt, dass er eine KI ist<small>Im ersten Gespräch sagt der Tutor: «Ich bin eine KI.» (Art.&nbsp;50)</small></dd></div><div><dt>KI-Zeichen</dt><dd>Oben im Bildschirm<small>Ein kleines KI-Zeichen zeigt, wann etwas von der KI zu sehen ist, und sagt, was.</small></dd></div><div><dt>Bilder und Dateien</dt><dd>Maschinenlesbar gekennzeichnet<small>Bilder der KI tragen die Kennzeichnung in der Bilddatei, PDF- und Word-Dateien den Vermerk «Mit KI erstellt».</small></dd></div></dl>
+                </article>
+                <article class="dp-group">
+                    <svg class="dp-icon dp-orange" viewBox="0 0 48 48" aria-hidden="true"><circle class="tint" cx="24" cy="24" r="20"/><g class="glyph" transform="translate(7.8 7.8) scale(1.35)"><circle cx="12" cy="12" r="8"/><path d="M6.4 6.4l11.2 11.2"/></g></svg>
+                    <h2>Was openTutor nicht tut</h2>
+                    <dl><div><dt>Gefühle</dt><dd>Keine Erkennung<small>Keine Erkennung von Gefühlen aus Gesicht oder Stimme (Art.&nbsp;5).</small></dd></div><div><dt>Prüfungsaufsicht</dt><dd>Kein Proctoring<small>Keine Überwachung von Schüler:innen bei Tests.</small></dd></div><div><dt>Werbung</dt><dd>Keine Werbeprofile<small>Was Schüler:innen lernen, dient dem Lernen, nicht der Werbung.</small></dd></div></dl>
+                </article>
+                <article class="dp-group">
+                    <svg class="dp-icon dp-purple" viewBox="0 0 48 48" aria-hidden="true"><circle class="tint" cx="24" cy="24" r="20"/><g class="glyph" transform="translate(7.8 7.8) scale(1.35)"><path d="M9 6.5h10M9 12h10M9 17.5h10"/><circle cx="5" cy="6.5" r="1"/><circle cx="5" cy="12" r="1"/><circle cx="5" cy="17.5" r="1"/></g></svg>
+                    <h2>Nachvollziehbar</h2>
+                    <dl><div><dt>Einstufung</dt><dd>Schriftlich festgehalten<small>Wie wir openTutor nach der KI-Verordnung einstufen und warum, schicken wir Ihnen auf Anfrage.</small></dd></div><div><dt>KI-Kompetenz</dt><dd>Leitfaden für Lehrpersonen<small>Was die KI kann, wo sie irrt und wie man sie prüft (Art.&nbsp;4). Auf Anfrage.</small></dd></div><div><dt>Quellcode</dt><dd>Ab 1.&nbsp;Januar 2027 öffentlich<small>Dann kann jede Schule nachlesen, wie der Tutor arbeitet und bewertet. <a href="/code/">Schon jetzt auf Anfrage</a>.</small></dd></div></dl>
+                </article>
+            </div>
+            <p class="dp-legal">Stand: Dezember 2026. Die Pflichten aus dem EU AI Act gelten gestaffelt. Rechtlich massgebend ist der Vertrag mit Ihrer Schule.</p>
+            <div class="dp-cta">
+                <div>
+                    <h2>Unterlagen für Schulleitung und Träger</h2>
+                    <p>Wir schicken Ihnen unsere Einstufung nach der KI-Verordnung und den Leitfaden zur KI-Kompetenz für Ihr Kollegium.</p>
+                </div>
+                <div class="dp-actions">
+                    <a class="btn btn-primary" href="mailto:friedrich@tutor.new?subject=EU%20AI%20Act%20und%20openTutor">Unterlagen anfragen</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="colophon">
+    <div class="wrap">
+        <div class="ft-top"><a class="ft-name" href="/"><svg class="ft-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="11.5" r="6.5" fill="#14a35a"/><path stroke="currentColor" d="M9 23c11 7 35 7 46 0M32 28.5V57" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg>openTutor</a><nav class="ft-links" aria-label="Fusszeile"><a href="/fortbildungen/">Fortbildungen</a><a href="/code/">Code</a><a href="/impressum/">Impressum</a><a href="/impressum/#datenschutz">Datenschutz</a></nav></div>
+        <div class="ft-bottom"><span>© 2026 Sophia Labs GmbH, Zürich · <a href="mailto:friedrich@tutor.new">friedrich@tutor.new</a></span><span class="ft-swiss"><svg class="ft-flag" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="3" fill="#da291c"/><path fill="#fff" d="M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z"/></svg>Entwickelt in der Schweiz</span></div>
+    </div>
+</footer>
+
+</body>
+</html>
