@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Live online – openTutor</title>
+    <meta name="description" content="Live workshops on openTutor, on Zoom: we show openTutor and answer your questions.">
+    <link rel="canonical" href="https://opentutor.ch/en/training/live/">
+    <link rel="alternate" hreflang="de" href="https://opentutor.ch/fortbildungen/live/">
+    <link rel="alternate" hreflang="en" href="https://opentutor.ch/en/training/live/">
+    <link rel="alternate" hreflang="x-default" href="https://opentutor.ch/en/training/live/">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#ffffff">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="openTutor">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://opentutor.ch/en/training/live/">
+    <meta property="og:title" content="Live online">
+    <meta property="og:description" content="Live workshops on openTutor, on Zoom: we show openTutor and answer your questions.">
+    <meta property="og:image" content="https://opentutor.ch/og/opentutor.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="openTutor – The AI operating system for schools. A school building in cross-section: four rooms, connected to a server in the basement.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preload" href="/fonts/Castoro-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/style.css?v=9b4870cbb1">
+    <style>
+        /* Privacy fact sheet: four groups side by side, each with a two-tone icon and ruled terms,
+           a legal note, and a call to action for the school's data protection office. */
+        .dp {
+            padding: 64px 0 88px;
+        }
+
+        .dp-back {
+            display: inline-block;
+            margin-bottom: 28px;
+            font-size: 15px;
+        }
+
+        .dp h1 {
+            margin: 0 0 14px;
+            font-family: var(--serif);
+            font-weight: 400;
+            font-size: clamp(40px, 5.4vw, 64px);
+            line-height: 1.05;
+            letter-spacing: -0.015em;
+        }
+
+        .dp-lead {
+            max-width: 34em;
+            margin: 0 0 48px;
+            font-size: 20px;
+        }
+
+        .dp-groups {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            border-top: 1px solid var(--ink);
+            border-bottom: 1px solid var(--ink);
+        }
+
+        .dp-group {
+            padding: 24px 22px 26px;
+        }
+
+        .dp-group:first-child {
+            padding-left: 0;
+        }
+
+        .dp-group:last-child {
+            padding-right: 0;
+        }
+
+        .dp-group + .dp-group {
+            border-left: 1px solid var(--rule);
+        }
+
+        .dp-icon {
+            display: block;
+            width: 76px;
+            height: 76px;
+            margin: 0 0 14px -6px;
+        }
+
+        .dp-icon .tint { fill: var(--tint); }
+        .dp-icon .glyph { fill: none; stroke: var(--tone); stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; }
+        .dp-blue { --tone: #2747c4; --tint: #dde5ff; }
+        .dp-green { --tone: #12734a; --tint: #d3efdf; }
+        .dp-orange { --tone: #c4521f; --tint: #fde0cd; }
+        .dp-purple { --tone: #7b4aa0; --tint: #efe3f7; }
+
+        .dp-group h2 {
+            margin: 0 0 12px;
+            font-family: var(--serif);
+            font-weight: 400;
+            font-size: 26px;
+            line-height: 1.15;
+        }
+
+        .dp-group dl {
+            margin: 0;
+        }
+
+        .dp-group dl div {
+            padding: 11px 0 12px;
+            border-top: 1px solid var(--rule);
+        }
+
+        .dp-group dt {
+            font-size: 12.5px;
+            font-weight: 650;
+            letter-spacing: 0.02em;
+            color: var(--muted);
+        }
+
+        .dp-group dd {
+            margin: 2px 0 0;
+            font-size: 17px;
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
+        .dp-group small {
+            display: block;
+            margin-top: 3px;
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 1.4;
+            color: var(--muted);
+        }
+
+        .dp-legal {
+            max-width: 46em;
+            margin: 18px 0 0;
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .dp-cta {
+            display: grid;
+            grid-template-columns: minmax(0, 1.4fr) auto;
+            gap: 24px 48px;
+            align-items: center;
+            margin-top: 56px;
+            padding: 30px 34px;
+            background: #d3efdf;
+        }
+
+        .dp-cta h2 {
+            margin: 0 0 8px;
+            font-family: var(--serif);
+            font-weight: 400;
+            font-size: 28px;
+            line-height: 1.15;
+        }
+
+        .dp-cta p {
+            margin: 0;
+            font-size: 16px;
+        }
+
+        .dp-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .btn {
+            padding: 12px 20px;
+            font-size: 15px;
+            font-weight: 650;
+            text-decoration: none;
+            border: 1.5px solid var(--ink);
+        }
+
+        .btn-primary {
+            color: #fff;
+            background: var(--ink);
+        }
+
+        .btn:hover {
+            color: #fff;
+            background: #2747c4;
+            border-color: #2747c4;
+        }
+
+        .colophon {
+            border-top: 3px solid var(--ink);
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .colophon .wrap {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem 1.6rem;
+            padding-top: 18px;
+            padding-bottom: 44px;
+        }
+
+        .colophon p {
+            margin: 0 auto 0 0;
+        }
+
+        @media (max-width: 1000px) {
+            .dp-groups {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .dp-group:nth-child(3) {
+                padding-left: 0;
+                border-left: 0;
+            }
+
+            .dp-group:nth-child(2) {
+                padding-right: 0;
+            }
+
+            .dp-group:nth-child(n + 3) {
+                border-top: 1px solid var(--ink);
+            }
+        }
+
+        @media (max-width: 640px) {
+            .dp {
+                padding-top: 40px;
+            }
+
+            .dp-groups {
+                grid-template-columns: 1fr;
+            }
+
+            .dp-group,
+            .dp-group:nth-child(2),
+            .dp-group:nth-child(3) {
+                padding: 22px 0 24px;
+                border-left: 0;
+            }
+
+            .dp-group + .dp-group {
+                border-top: 1px solid var(--ink);
+                border-left: 0;
+            }
+
+            .dp-cta {
+                grid-template-columns: 1fr;
+                padding: 24px 22px;
+            }
+        }
+
+        /* Imprint and privacy notice: ruled rows, a short label on the left and the text on the right. */
+        .lg-rows {
+            max-width: 980px;
+            margin: 0 0 64px;
+            border-top: 1px solid var(--ink);
+        }
+
+        .lg-rows > div {
+            display: grid;
+            grid-template-columns: 220px minmax(0, 1fr);
+            gap: 4px 32px;
+            padding: 16px 0 18px;
+            border-bottom: 1px solid var(--rule);
+        }
+
+        .lg-rows dt {
+            font-weight: 650;
+        }
+
+        .lg-rows dd {
+            max-width: 40em;
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .lg-rows dd p {
+            margin: 0 0 8px;
+        }
+
+        .lg-rows dd p:last-child {
+            margin: 0;
+        }
+
+        .dp h2 {
+            margin: 0 0 14px;
+            font-family: var(--serif);
+            font-weight: 400;
+            font-size: clamp(30px, 3.4vw, 40px);
+            line-height: 1.1;
+            scroll-margin-top: 24px;
+        }
+
+        .lg-date {
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        @media (max-width: 640px) {
+            .lg-rows > div {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .ar { padding: 64px 0 88px; }
+        .ar .wrap > * { max-width: 40em; }
+        .ar h1 { margin: 0 0 14px; font-family: var(--serif); font-weight: 400;
+                 font-size: clamp(36px, 4.6vw, 54px); line-height: 1.08; letter-spacing: -0.015em; }
+        .ar-meta { margin: 0 0 36px; font-size: 14px; color: var(--muted); }
+        .ar-lead { font-size: 20px; margin: 0 0 40px; }
+        .ar h2 { margin: 44px 0 12px; font-family: var(--serif); font-weight: 400; font-size: 28px; line-height: 1.2; }
+        .ar li { margin-bottom: 8px; }
+        .ar-example { border-left: 3px solid var(--ink); padding: 4px 0 4px 16px; font-style: italic; }
+        .ar details { border-top: 1px solid var(--ink); padding: 12px 0; }
+        .ar details:last-of-type { border-bottom: 1px solid var(--ink); }
+        .ar summary { cursor: pointer; font-weight: 600; }
+        .ar-list { list-style: none; padding: 0; margin: 32px 0 0; border-top: 1px solid var(--ink); }
+        .ar-list li { margin: 0; border-bottom: 1px solid var(--ink); }
+        .ar-list a { display: block; padding: 18px 0; color: inherit; text-decoration: none; }
+        .ar-list a:hover strong { text-decoration: underline; }
+        .ar-list strong { display: block; font-family: var(--serif); font-weight: 400; font-size: 26px; }
+        .ar-list span { color: var(--muted); font-size: 15px; }
+    </style>
+    
+
+<style>
+/* Fortbildungen: three choices side by side, each a whole clickable block, then one ruled section per choice. */
+.fb { padding: 36px 0 72px; }
+.fb h1 { margin: 0 0 22px; font-family: var(--serif); font-weight: 400; font-size: 38px; line-height: 1.1; letter-spacing: -0.01em; }
+.fb-pick { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.fb-lead { margin: 0 0 36px; font-size: 19px; line-height: 1.55; }
+#fortbildungen .sbs-head { margin-bottom: 18px; }
+#fortbildungen .fb-lead { margin-bottom: 60px; }
+#fortbildungen { padding-bottom: 56px; }
+.fb h1 ~ .fb-lead { margin-bottom: 56px; }
+.fb h1 + .fb-lead { margin-top: -4px; }
+.fb-pick a { display: block; padding: 4px 28px 8px; text-decoration: none; color: inherit; }
+.fb-pick a:first-child { padding-left: 0; }
+.fb-pick a + a { border-left: 1px solid var(--rule); }
+.fb-pick a:hover { background: #f5f5f5; }
+.fb-pick a:first-child:hover { box-shadow: -14px 0 0 #f5f5f5; }
+.fb-pick svg { display: block; width: 44px; height: 44px; margin: 0 0 10px -3px; }
+.fb-pick strong { display: block; font-family: var(--serif); font-weight: 400; font-size: 24px; line-height: 1.15; }
+.fb-pick span { display: block; margin-top: 3px; font-size: 15px; color: var(--muted); }
+.fb-pick a:hover strong { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
+.fb-sec { margin-top: 56px; scroll-margin-top: 20px; }
+.fb-sec h2 { margin: 0 0 10px; font-family: var(--serif); font-weight: 400; font-size: 28px; line-height: 1.15; }
+.fb-list { border-top: 1px solid var(--ink); }
+.fb-list:empty { display: none; }
+.fb-row { display: grid; grid-template-columns: 150px minmax(0, 1fr) 190px; gap: 4px 28px; align-items: baseline; padding: 12px 0 13px; border-bottom: 1px solid var(--rule); text-decoration: none; color: inherit; }
+.fb-row:hover { background: #f5f5f5; box-shadow: -14px 0 0 #f5f5f5, 14px 0 0 #f5f5f5; }
+.fb-row:hover .fb-title { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
+.fb-kind { font-size: 12.5px; font-weight: 650; letter-spacing: 0.02em; white-space: nowrap; display: flex; gap: 8px; align-items: center; }
+.fb-kind::before { content: ""; width: 10px; height: 10px; background: var(--tone); flex: none; }
+.k-media { --tone: #2747c4; } .k-live { --tone: #c4521f; } .k-school { --tone: #12734a; }
+.fb-title { display: block; font-family: var(--serif); font-size: 21px; line-height: 1.2; }
+.fb-desc { display: block; margin-top: 2px; font-size: 15px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fb-when { font-size: 13px; color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
+.fb-when strong { display: block; color: var(--ink); font-size: 14px; }
+.fb-pin { background: #d3efdf; box-shadow: -14px 0 0 #d3efdf, 14px 0 0 #d3efdf; border-bottom-color: #d3efdf; }
+.fb-pin:hover { background: #c3e7d2; box-shadow: -14px 0 0 #c3e7d2, 14px 0 0 #c3e7d2; }
+.fb-sample { font-size: 12px; font-weight: 650; color: #c4521f; margin-left: 6px; font-family: var(--sans); vertical-align: 3px; }
+.fb-note { margin: 10px 0 0; font-size: 14px; color: var(--muted); }
+.qa-more { display: inline-block; margin-top: 6px; font-weight: 650; }
+@media (max-width: 760px) {
+  .fb-pick { grid-template-columns: 1fr; }
+  .fb-pick a, .fb-pick a:first-child { padding: 16px 0; } .fb-pick a + a { border-left: 0; border-top: 1px solid var(--rule); }
+  .fb-row { grid-template-columns: minmax(0, 1fr); gap: 4px; } .fb-when { text-align: left; } .fb-when strong { display: inline; margin-right: 8px; }
+}
+</style>
+<style>
+body { min-height: 100vh; display: flex; flex-direction: column; }
+body > main { flex: 1 0 auto; }
+.colophon { flex-shrink: 0; }
+.colophon .wrap { display: block; padding-top: 22px; padding-bottom: 40px; }
+.ft-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 28px; }
+.ft-name { margin-right: auto; font-family: var(--serif); font-size: 21px; color: var(--ink); text-decoration: none; white-space: nowrap; }
+.ft-mark { width: 0.95em; height: 0.95em; margin-right: 0.2em; vertical-align: -0.14em; }
+.ft-links { display: flex; flex-wrap: wrap; gap: 6px 24px; font-size: 15px; }
+.ft-links a { color: var(--ink); text-decoration: none; }
+.ft-links a:hover, .ft-bottom a:hover { text-decoration: underline; }
+.ft-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; margin-top: 16px; font-size: 13.5px; color: var(--muted); }
+.ft-swiss { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); letter-spacing: 0.02em; white-space: nowrap; }
+.ft-flag { width: 14px; height: 14px; flex: none; }
+.ft-bottom a { color: var(--muted); text-decoration: none; }
+</style>    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://opentutor.ch/#website", "url": "https://opentutor.ch/", "name": "openTutor", "inLanguage": "de", "publisher": {"@id": "https://opentutor.ch/#organization"}}, {"@type": "Organization", "@id": "https://opentutor.ch/#organization", "name": "Sophia Labs GmbH", "url": "https://opentutor.ch/", "logo": "https://opentutor.ch/icon-512.png", "email": "friedrich@tutor.new", "address": {"@type": "PostalAddress", "streetAddress": "Schärenmoosstrasse 76", "postalCode": "8052", "addressLocality": "Zürich", "addressCountry": "CH"}, "taxID": "CHE-441.358.240"}, {"@type": "SoftwareApplication", "@id": "https://opentutor.ch/#software", "name": "openTutor", "description": "openTutor is the open-source AI operating system for schools: a tutor of their own for every child, working with the teacher's material.", "url": "https://opentutor.ch/", "applicationCategory": "EducationalApplication", "operatingSystem": "Web, iOS, Android", "inLanguage": ["de", "en"], "author": {"@id": "https://opentutor.ch/#organization"}, "publisher": {"@id": "https://opentutor.ch/#organization"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CHF", "description": "The software is free. Hosted by us, the school pays for the AI usage it causes."}}, {"@type": "WebPage", "@id": "https://opentutor.ch/en/training/live/#webpage", "url": "https://opentutor.ch/en/training/live/", "name": "Live online – openTutor", "inLanguage": "en", "isPartOf": {"@id": "https://opentutor.ch/#website"}, "about": {"@id": "https://opentutor.ch/#software"}, "dateModified": "2026-12-07"}]}</script>
+</head>
+<body>
+
+<header class="masthead">
+    <div class="wrap">
+        <a class="wordmark" href="/en/"><svg class="wordmark-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="11.5" r="6.5" fill="#14a35a"/><path stroke="currentColor" d="M9 23c11 7 35 7 46 0M32 28.5V57" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg>openTutor</a>
+        <nav aria-label="Links">
+            <a href="/en/training/">Training</a>
+            <a href="/en/code/">Code</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+<section class="fb"><div class="wrap"><a class="rq-back" href="/en/training/" style="display:inline-block;margin-bottom:14px;font-size:15px">← Training</a><h1>Live online</h1><p class="fb-lead">Regular workshops on Zoom: we show openTutor and answer your questions.</p><div class="fb-list"><a class="fb-row" href="/en/training/live/introduction-2027-01-13/"><span class="fb-kind k-live">Live · 60 min</span><span><span class="fb-title">Introduction to openTutor</span><span class="fb-desc">From the first class to the first submission, with a Q&amp;A.</span></span><span class="fb-when"><strong>Wed, Jan 13, 2027</strong>7–8 pm ET · Zoom</span></a><a class="fb-row" href="/en/training/live/vibe-coding-learning-games-2027-01-20/"><span class="fb-kind k-live">Live · 60 min</span><span><span class="fb-title">Vibe-coding learning games with openTutor</span><span class="fb-desc">Describe a learning game and openTutor builds it: try it out, adapt it, share it with the class.</span></span><span class="fb-when"><strong>Wed, Jan 20, 2027</strong>7–8 pm ET · Zoom</span></a></div></div></section>
+</main>
+
+<footer class="colophon">
+    <div class="wrap">
+        <div class="ft-top"><a class="ft-name" href="/en/"><svg class="ft-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="11.5" r="6.5" fill="#14a35a"/><path stroke="currentColor" d="M9 23c11 7 35 7 46 0M32 28.5V57" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg>openTutor</a><nav class="ft-links" aria-label="Footer"><a href="/en/training/">Training</a><a href="/en/code/">Code</a><a href="/en/legal-notice/">Legal notice</a><a href="/en/legal-notice/#datenschutz">Privacy</a></nav></div>
+        <div class="ft-bottom"><span>© 2026 <a href="https://sophiaedulabs.com">Sophia Labs GmbH</a>, Zurich · <a href="mailto:friedrich@tutor.new">friedrich@tutor.new</a></span><span class="ft-lang"><a href="/fortbildungen/live/" lang="de" hreflang="de" onclick="try{localStorage.setItem('ot-lang','de')}catch(e){}">Deutsch</a> · <strong>English</strong></span></div>
+    </div>
+</footer>
+
+</body>
+</html>

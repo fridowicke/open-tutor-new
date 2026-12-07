@@ -345,3 +345,7 @@ a:hover {
         right: calc(100% + 28px + var(--back-shift));
     }
 }
+
+/* The two languages, in the bottom row of the footer. */
+.ft-lang { letter-spacing: 0.02em; white-space: nowrap; }
+.ft-lang strong { font-weight: 600; color: var(--ink); }

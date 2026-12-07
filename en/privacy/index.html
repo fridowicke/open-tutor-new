@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy fact sheet – openTutor</title>
+    <meta name="description" content="How openTutor handles students' data: hosted in the US or on your own servers, no AI training, no advertising, no sale. The fact sheet to pass on.">
+    <link rel="canonical" href="https://opentutor.ch/en/privacy/">
+    <link rel="alternate" hreflang="de" href="https://opentutor.ch/datenschutz/">
+    <link rel="alternate" hreflang="en" href="https://opentutor.ch/en/privacy/">
+    <link rel="alternate" hreflang="x-default" href="https://opentutor.ch/en/privacy/">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#ffffff">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="openTutor">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://opentutor.ch/en/privacy/">
+    <meta property="og:title" content="Privacy fact sheet – openTutor">
+    <meta property="og:description" content="How openTutor handles students' data: hosted in the US or on your own servers, no AI training, no advertising, no sale. The fact sheet to pass on.">
+    <meta property="og:image" content="https://opentutor.ch/og/datenschutz.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="openTutor's privacy fact sheet: hosted in the US, no AI training, no advertising, no sale of student data.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preload" href="/fonts/Castoro-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/style.css?v=9b4870cbb1">
+    <style>
+        /* Privacy fact sheet: four groups side by side, each with a two-tone icon and ruled terms,
+           a legal note, and a call to action for the school's data protection office. */
+        .dp {
+            padding: 64px 0 88px;
+        }
+
+        .dp-back {
+            display: inline-block;
+            margin-bottom: 28px;
+            font-size: 15px;
+        }
+
+        .dp h1 {
+            margin: 0 0 14px;
+            font-family: var(--serif);
+            font-weight: 400;
+            font-size: clamp(40px, 5.4vw, 64px);
+            line-height: 1.05;
+            letter-spacing: -0.015em;
+        }
+
+        .dp-lead {
+            max-width: 34em;
+            margin: 0 0 48px;
+            font-size: 20px;
+        }
+
+        .dp-groups {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            border-top: 1px solid var(--ink);
+            border-bottom: 1px solid var(--ink);
+        }
+
+        .dp-group {
+            padding: 24px 22px 26px;
+        }
+
+        .dp-group:first-child {
+            padding-left: 0;
+        }
+
+        .dp-group:last-child {
+            padding-right: 0;
+        }
+
+        .dp-group + .dp-group {
+            border-left: 1px solid var(--rule);
+        }
+
+        .dp-icon {
+            display: block;
+            width: 76px;
+            height: 76px;
+            margin: 0 0 14px -6px;
+        }
+
+        .dp-icon .tint { fill: var(--tint); }
+        .dp-icon .glyph { fill: none; stroke: var(--tone); stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; }
+        .dp-blue { --tone: #2747c4; --tint: #dde5ff; }
+        .dp-green { --tone: #12734a; --tint: #d3efdf; }
+        .dp-orange { --tone: #c4521f; --tint: #fde0cd; }
+        .dp-purple { --tone: #7b4aa0; --tint: #efe3f7; }
+
+        .dp-group h2 {
+            margin: 0 0 12px;
+            font-family: var(--serif);
+            font-weight: 400;
+            font-size: 26px;
+            line-height: 1.15;
+        }
+
+        .dp-group dl {
+            margin: 0;
+        }
+
+        .dp-group dl div {
+            padding: 11px 0 12px;
+            border-top: 1px solid var(--rule);
+        }
+
+        .dp-group dt {
+            font-size: 12.5px;
+            font-weight: 650;
+            letter-spacing: 0.02em;
+            color: var(--muted);
+        }
+
+        .dp-group dd {
+            margin: 2px 0 0;
+            font-size: 17px;
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
+        .dp-group small {
+            display: block;
+            margin-top: 3px;
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 1.4;
+            color: var(--muted);
+        }
+
+        .dp-legal {
+            max-width: 46em;
+            margin: 18px 0 0;
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .dp-cta {
+            display: grid;
+            grid-template-columns: minmax(0, 1.4fr) auto;
+            gap: 24px 48px;
+            align-items: center;
+            margin-top: 56px;
+            padding: 30px 34px;
+            background: #d3efdf;
+        }
+
+        .dp-cta h2 {
+            margin: 0 0 8px;
+            font-family: var(--serif);
+            font-weight: 400;
+            font-size: 28px;
+            line-height: 1.15;
+        }
+
+        .dp-cta p {
+            margin: 0;
+            font-size: 16px;
+        }
+
+        .dp-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .btn {
+            padding: 12px 20px;
+            font-size: 15px;
+            font-weight: 650;
+            text-decoration: none;
+            border: 1.5px solid var(--ink);
+        }
+
+        .btn-primary {
+            color: #fff;
+            background: var(--ink);
+        }
+
+        .btn:hover {
+            color: #fff;
+            background: #2747c4;
+            border-color: #2747c4;
+        }
+
+        @media (max-width: 1000px) {
+            .dp-groups {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .dp-group:nth-child(3) {
+                padding-left: 0;
+                border-left: 0;
+            }
+
+            .dp-group:nth-child(2) {
+                padding-right: 0;
+            }
+
+            .dp-group:nth-child(n + 3) {
+                border-top: 1px solid var(--ink);
+            }
+        }
+
+        @media (max-width: 640px) {
+            .dp {
+                padding-top: 40px;
+            }
+
+            .dp-groups {
+                grid-template-columns: 1fr;
+            }
+
+            .dp-group,
+            .dp-group:nth-child(2),
+            .dp-group:nth-child(3) {
+                padding: 22px 0 24px;
+                border-left: 0;
+            }
+
+            .dp-group + .dp-group {
+                border-top: 1px solid var(--ink);
+                border-left: 0;
+            }
+
+            .dp-cta {
+                grid-template-columns: 1fr;
+                padding: 24px 22px;
+            }
+        }
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://opentutor.ch/#website", "url": "https://opentutor.ch/", "name": "openTutor", "inLanguage": "de", "publisher": {"@id": "https://opentutor.ch/#organization"}}, {"@type": "Organization", "@id": "https://opentutor.ch/#organization", "name": "Sophia Labs GmbH", "url": "https://opentutor.ch/", "logo": "https://opentutor.ch/icon-512.png", "email": "friedrich@tutor.new", "address": {"@type": "PostalAddress", "streetAddress": "Schärenmoosstrasse 76", "postalCode": "8052", "addressLocality": "Zürich", "addressCountry": "CH"}, "taxID": "CHE-441.358.240"}, {"@type": "SoftwareApplication", "@id": "https://opentutor.ch/#software", "name": "openTutor", "description": "openTutor is the open-source AI operating system for schools: a tutor of their own for every child, working with the teacher's material.", "url": "https://opentutor.ch/", "applicationCategory": "EducationalApplication", "operatingSystem": "Web, iOS, Android", "inLanguage": ["de", "en"], "author": {"@id": "https://opentutor.ch/#organization"}, "publisher": {"@id": "https://opentutor.ch/#organization"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CHF", "description": "The software is free. Hosted by us, the school pays for the AI usage it causes."}}, {"@type": "WebPage", "@id": "https://opentutor.ch/en/privacy/#webpage", "url": "https://opentutor.ch/en/privacy/", "name": "Privacy fact sheet – openTutor", "inLanguage": "en", "isPartOf": {"@id": "https://opentutor.ch/#website"}, "about": {"@id": "https://opentutor.ch/#software"}, "dateModified": "2026-12-07"}]}</script>
+<style>
+body { min-height: 100vh; display: flex; flex-direction: column; }
+body > main { flex: 1 0 auto; }
+.colophon { flex-shrink: 0; }
+.colophon .wrap { display: block; padding-top: 22px; padding-bottom: 40px; }
+.ft-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 28px; }
+.ft-name { margin-right: auto; font-family: var(--serif); font-size: 21px; color: var(--ink); text-decoration: none; white-space: nowrap; }
+.ft-mark { width: 0.95em; height: 0.95em; margin-right: 0.2em; vertical-align: -0.14em; }
+.ft-links { display: flex; flex-wrap: wrap; gap: 6px 24px; font-size: 15px; }
+.ft-links a { color: var(--ink); text-decoration: none; }
+.ft-links a:hover, .ft-bottom a:hover { text-decoration: underline; }
+.ft-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; margin-top: 16px; font-size: 13.5px; color: var(--muted); }
+.ft-swiss { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); letter-spacing: 0.02em; white-space: nowrap; }
+.ft-flag { width: 14px; height: 14px; flex: none; }
+.ft-bottom a { color: var(--muted); text-decoration: none; }
+</style></head>
+<body>
+
+<header class="masthead">
+    <div class="wrap">
+        <a class="wordmark" href="/en/"><svg class="wordmark-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="11.5" r="6.5" fill="#14a35a"/><path stroke="currentColor" d="M9 23c11 7 35 7 46 0M32 28.5V57" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg>openTutor</a>
+        <nav aria-label="Links">
+            <a href="/en/training/">Training</a>
+            <a href="/en/code/">Code</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="dp">
+        <div class="wrap">
+            <a class="dp-back" href="/en/">← Back to openTutor</a>
+            <h1>Privacy fact sheet</h1>
+            <p class="dp-lead">What we commit to, to pass on to your school leadership, district and privacy officer.</p>
+            <div class="dp-groups">
+                <article class="dp-group">
+                    <svg class="dp-icon dp-blue" viewBox="0 0 48 48" aria-hidden="true"><circle class="tint" cx="24" cy="24" r="20"/><g class="glyph" transform="translate(7.8 7.8) scale(1.35)"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3M12 14.5v2.5"/></g></svg>
+                    <h2>Access &amp; oversight</h2>
+                    <dl>
+                        <div><dt>Access</dt><dd>A sign-in code per student<small>Issued by the school, renewable at any time, no private accounts.</small></dd></div>
+                        <div><dt>Oversight</dt><dd>Full transparency<small>Teachers see every interaction their class has with the tutor.</small></dd></div>
+                        <div><dt>Deletion</dt><dd>On request, in full<small>For individual students or the whole class.</small></dd></div>
+                    </dl>
+                </article>
+                <article class="dp-group">
+                    <svg class="dp-icon dp-green" viewBox="0 0 48 48" aria-hidden="true"><circle class="tint" cx="24" cy="24" r="20"/><g class="glyph" transform="translate(7.8 7.8) scale(1.35)"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.8 12.2l2.2 2.2 4.3-4.6"/></g></svg>
+                    <h2>Contracts &amp; code</h2>
+                    <dl>
+                        <div><dt>Contracts</dt><dd>Data agreement on request<small>A data processing agreement for your school or district.</small></dd></div>
+                        <div><dt>Source code</dt><dd>Public<small>Any school can read how the tutor works and what happens to the data.</small></dd></div>
+                    </dl>
+                </article>
+                <article class="dp-group">
+                    <svg class="dp-icon dp-orange" viewBox="0 0 48 48" aria-hidden="true"><circle class="tint" cx="24" cy="24" r="20"/><g class="glyph" transform="translate(7.8 7.8) scale(1.35)"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></g></svg>
+                    <h2>US hosting</h2>
+                    <dl>
+                        <div><dt>Hosting</dt><dd>United States<small>Hosted by us, data is stored only on servers in the US.</small></dd></div>
+                        <div><dt>Own server</dt><dd>One per school<small>Hosted by us, every school runs on its own server.</small></dd></div>
+                        <div><dt>Self-hosted</dt><dd>On your server<small>Data leaves your infrastructure only for AI and speech.</small></dd></div>
+                    </dl>
+                </article>
+                <article class="dp-group">
+                    <svg class="dp-icon dp-purple" viewBox="0 0 48 48" aria-hidden="true"><circle class="tint" cx="24" cy="24" r="20"/><g class="glyph" transform="translate(7.8 7.8) scale(1.35)"><circle cx="12" cy="12" r="8"/><path d="M6.4 6.4l11.2 11.2M9 10.5c.8-1.4 2.6-2 4-1.2M15 13.5c-.8 1.4-2.6 2-4 1.2"/></g></svg>
+                    <h2>No AI training</h2>
+                    <dl>
+                        <div><dt>AI training</dt><dd>No<small>Your classes' data trains no AI models.</small></dd></div>
+                        <div><dt>Advertising &amp; sale</dt><dd>None<small>Student data is not a business model.</small></dd></div>
+                        <div><dt>Safeguarding</dt><dd>The teacher is informed<small>When a conversation touches on a sensitive topic.</small></dd></div>
+                    </dl>
+                </article>
+            </div>
+            <p class="dp-legal">The contract with your school and the data processing agreement are legally binding.</p>
+            <div class="dp-cta">
+                <div>
+                    <h2>Questions from your privacy officer? We answer them directly.</h2>
+                    <p>Send us the questions from your school or your district. You get written answers from the people who build openTutor, and the data processing agreement if you wish.</p>
+                </div>
+                <div class="dp-actions">
+                    <a class="btn btn-primary" href="mailto:friedrich@tutor.new?subject=Privacy%20questions%20about%20openTutor">Ask your questions</a>
+                    <a class="btn" href="/en/">Back to openTutor</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="colophon">
+    <div class="wrap">
+        <div class="ft-top"><a class="ft-name" href="/en/"><svg class="ft-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="11.5" r="6.5" fill="#14a35a"/><path stroke="currentColor" d="M9 23c11 7 35 7 46 0M32 28.5V57" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg>openTutor</a><nav class="ft-links" aria-label="Footer"><a href="/en/training/">Training</a><a href="/en/code/">Code</a><a href="/en/legal-notice/">Legal notice</a><a href="/en/legal-notice/#datenschutz">Privacy</a></nav></div>
+        <div class="ft-bottom"><span>© 2026 <a href="https://sophiaedulabs.com">Sophia Labs GmbH</a>, Zurich · <a href="mailto:friedrich@tutor.new">friedrich@tutor.new</a></span><span class="ft-lang"><a href="/datenschutz/" lang="de" hreflang="de" onclick="try{localStorage.setItem('ot-lang','de')}catch(e){}">Deutsch</a> · <strong>English</strong></span></div>
+    </div>
+</footer>
+
+</body>
+</html>
