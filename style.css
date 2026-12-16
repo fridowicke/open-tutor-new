@@ -347,6 +347,14 @@ a:hover {
 }
 
 /* The two languages, in the bottom row of the footer. */
-.ft-lang a { display: inline-flex; align-items: center; padding: 4px; margin: -4px; color: var(--muted); }
-.ft-lang a:hover { color: var(--ink); }
+.ft-lang details { position: relative; }
+.ft-lang summary { display: flex; align-items: center; padding: 4px; margin: -4px; color: var(--muted); cursor: pointer; list-style: none; }
+.ft-lang summary::-webkit-details-marker { display: none; }
+.ft-lang summary:hover, .ft-lang details[open] summary { color: var(--ink); }
 .ft-globe { width: 16px; height: 16px; }
+.ft-lang-menu { position: absolute; right: -10px; bottom: calc(100% + 10px); display: flex; flex-direction: column; min-width: 120px; padding: 6px 0; background: var(--paper, #fff); border: 1px solid var(--ink); font-size: 14px; z-index: 10; }
+.ft-lang-menu strong, .ft-lang-menu a { padding: 6px 14px; white-space: nowrap; }
+.ft-lang-menu strong { font-weight: 600; color: var(--ink); }
+.ft-lang-menu a { color: var(--muted); text-decoration: none; }
+.ft-lang-menu a:hover { color: var(--ink); background: rgba(0,0,0,0.04); text-decoration: none; }
+@media (max-width: 640px) { .ft-lang-menu { right: auto; left: -10px; } }
