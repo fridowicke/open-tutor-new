@@ -27,7 +27,7 @@
     <meta property="og:image:alt" content="openTutor – The AI operating system for schools. A school building in cross-section: four rooms, connected to a server in the basement.">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="preload" href="/fonts/Castoro-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/style.css?v=a0ab2572c6">
+    <link rel="stylesheet" href="/style.css?v=1a18593ed9">
     <style>
         /* Privacy fact sheet: four groups side by side, each with a two-tone icon and ruled terms,
            a legal note, and a call to action for the school's data protection office. */
@@ -383,8 +383,13 @@ body > main { flex: 1 0 auto; }
 .ft-links a { color: var(--ink); text-decoration: none; }
 .ft-links a:hover, .ft-bottom a:hover { text-decoration: underline; }
 .ft-bottom { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; margin-top: 20px; font-size: 13.5px; color: var(--muted); }
-.ft-bottom .ft-lang { order: 3; margin-left: auto; }
-@media (max-width: 640px) { .ft-top { flex-direction: column; align-items: flex-start; gap: 14px; } .colophon .ft-links { gap: 6px 20px; } .ft-bottom { flex-direction: column; align-items: flex-start; gap: 6px; } .ft-bottom .ft-lang { margin: 6px 0 0; } }
+.colophon .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding-top: 26px; padding-bottom: 44px; }
+.ft-top, .ft-bottom { display: contents; }
+.colophon .ft-name { order: 1; margin-right: 0; }
+.ft-bottom > span:first-child { order: 2; }
+.colophon .ft-links { order: 3; margin-left: auto; }
+.ft-bottom .ft-lang { order: 4; }
+@media (max-width: 640px) { .colophon .ft-links { margin-left: 0; width: 100%; gap: 6px 20px; } .ft-bottom > span:first-child { order: 4; } .ft-bottom .ft-lang { order: 2; margin-left: auto; } }
 .ft-bottom a { color: var(--muted); text-decoration: none; }
 </style>    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://opentutor.ch/#website", "url": "https://opentutor.ch/", "name": "openTutor", "inLanguage": "de", "publisher": {"@id": "https://opentutor.ch/#organization"}}, {"@type": "Organization", "@id": "https://opentutor.ch/#organization", "name": "Sophia Labs GmbH", "url": "https://opentutor.ch/", "logo": "https://opentutor.ch/icon-512.png", "email": "friedrich@tutor.new", "address": {"@type": "PostalAddress", "streetAddress": "Schärenmoosstrasse 76", "postalCode": "8052", "addressLocality": "Zürich", "addressCountry": "CH"}, "taxID": "CHE-441.358.240"}, {"@type": "SoftwareApplication", "@id": "https://opentutor.ch/#software", "name": "openTutor", "description": "openTutor is the open-source AI operating system for schools: a tutor of their own for every child, working with the teacher's material.", "url": "https://opentutor.ch/", "applicationCategory": "EducationalApplication", "operatingSystem": "Web, iOS, Android", "inLanguage": ["de", "en"], "author": {"@id": "https://opentutor.ch/#organization"}, "publisher": {"@id": "https://opentutor.ch/#organization"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CHF", "description": "The software is free. Hosted by us, the school pays for the AI usage it causes."}}, {"@type": "WebPage", "@id": "https://opentutor.ch/en/training/#webpage", "url": "https://opentutor.ch/en/training/", "name": "Training – openTutor", "inLanguage": "en", "isPartOf": {"@id": "https://opentutor.ch/#website"}, "about": {"@id": "https://opentutor.ch/#software"}, "dateModified": "2026-12-07"}]}</script>
 </head>

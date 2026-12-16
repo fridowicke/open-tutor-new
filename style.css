@@ -357,4 +357,3 @@ a:hover {
 .ft-lang-menu strong { font-weight: 600; color: var(--ink); }
 .ft-lang-menu a { color: var(--muted); text-decoration: none; }
 .ft-lang-menu a:hover { color: var(--ink); background: rgba(0,0,0,0.04); text-decoration: none; }
-@media (max-width: 640px) { .ft-lang-menu { right: auto; left: -10px; } }
