@@ -27,7 +27,7 @@
     <meta property="og:image:alt" content="openTutor – The AI operating system for schools. A school building in cross-section: four rooms, connected to a server in the basement.">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="preload" href="/fonts/Castoro-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/style.css?v=9b4870cbb1">
+    <link rel="stylesheet" href="/style.css?v=1dc806cf72">
     <style>
         /* Privacy fact sheet: four groups side by side, each with a two-tone icon and ruled terms,
            a legal note, and a call to action for the school's data protection office. */
@@ -382,11 +382,11 @@ body > main { flex: 1 0 auto; }
 .ft-links { display: flex; flex-wrap: wrap; gap: 6px 24px; font-size: 15px; }
 .ft-links a { color: var(--ink); text-decoration: none; }
 .ft-links a:hover, .ft-bottom a:hover { text-decoration: underline; }
-.ft-bottom { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin-top: 26px; padding-top: 16px; border-top: 1px solid var(--rule); font-size: 13.5px; color: var(--muted); }
-.ft-swiss { display: inline-flex; align-items: center; gap: 7px; padding-left: 20px; border-left: 1px solid var(--rule); white-space: nowrap; }
+.ft-bottom { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; margin-top: 20px; font-size: 13.5px; color: var(--muted); }
+.ft-swiss { display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; }
 .ft-flag { width: 12px; height: 12px; flex: none; }
 .ft-bottom .ft-lang { order: 3; margin-left: auto; }
-@media (max-width: 640px) { .ft-top { flex-direction: column; align-items: flex-start; gap: 14px; } .colophon .ft-links { gap: 6px 20px; } .ft-bottom { flex-direction: column; align-items: flex-start; gap: 6px; } .ft-swiss { padding-left: 0; border-left: 0; } .ft-bottom .ft-lang { margin: 8px 0 0; } }
+@media (max-width: 640px) { .ft-top { flex-direction: column; align-items: flex-start; gap: 14px; } .colophon .ft-links { gap: 6px 20px; } .ft-bottom { flex-direction: column; align-items: flex-start; gap: 6px; } .ft-bottom .ft-lang { margin: 6px 0 0; } }
 .ft-bottom a { color: var(--muted); text-decoration: none; }
 </style>    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://opentutor.ch/#website", "url": "https://opentutor.ch/", "name": "openTutor", "inLanguage": "de", "publisher": {"@id": "https://opentutor.ch/#organization"}}, {"@type": "Organization", "@id": "https://opentutor.ch/#organization", "name": "Sophia Labs GmbH", "url": "https://opentutor.ch/", "logo": "https://opentutor.ch/icon-512.png", "email": "friedrich@tutor.new", "address": {"@type": "PostalAddress", "streetAddress": "Schärenmoosstrasse 76", "postalCode": "8052", "addressLocality": "Zürich", "addressCountry": "CH"}, "taxID": "CHE-441.358.240"}, {"@type": "SoftwareApplication", "@id": "https://opentutor.ch/#software", "name": "openTutor", "description": "openTutor is the open-source AI operating system for schools: a tutor of their own for every child, working with the teacher's material.", "url": "https://opentutor.ch/", "applicationCategory": "EducationalApplication", "operatingSystem": "Web, iOS, Android", "inLanguage": ["de", "en"], "author": {"@id": "https://opentutor.ch/#organization"}, "publisher": {"@id": "https://opentutor.ch/#organization"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CHF", "description": "The software is free. Hosted by us, the school pays for the AI usage it causes."}}, {"@type": "WebPage", "@id": "https://opentutor.ch/en/training/live/#webpage", "url": "https://opentutor.ch/en/training/live/", "name": "Live online – openTutor", "inLanguage": "en", "isPartOf": {"@id": "https://opentutor.ch/#website"}, "about": {"@id": "https://opentutor.ch/#software"}, "dateModified": "2026-12-07"}]}</script>
 </head>
@@ -408,8 +408,8 @@ body > main { flex: 1 0 auto; }
 
 <footer class="colophon">
     <div class="wrap">
-        <div class="ft-top"><a class="ft-name" href="/en/"><svg class="ft-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="11.5" r="6.5" fill="#14a35a"/><path stroke="currentColor" d="M9 23c11 7 35 7 46 0M32 28.5V57" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg>openTutor</a><nav class="ft-links" aria-label="Footer"><a href="/en/training/">Training</a><a href="/en/code/">Code</a><a href="/en/legal-notice/">Legal notice</a><a href="/en/legal-notice/#datenschutz">Privacy</a></nav></div>
-        <div class="ft-bottom"><span>© 2026 <a href="https://sophiaedulabs.com">Sophia Labs GmbH</a>, Zurich</span><span class="ft-lang"><a href="/fortbildungen/live/" lang="de" hreflang="de" onclick="try{localStorage.setItem('ot-lang','de')}catch(e){}">Deutsch</a> · <strong>English</strong></span></div>
+        <div class="ft-top"><a class="ft-name" href="/en/"><svg class="ft-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="11.5" r="6.5" fill="#14a35a"/><path stroke="currentColor" d="M9 23c11 7 35 7 46 0M32 28.5V57" fill="none" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg>openTutor</a><nav class="ft-links" aria-label="Footer"><a href="/en/training/">Training</a><a href="/en/code/">Code</a><a href="/en/legal-notice/">Legal notice</a></nav></div>
+        <div class="ft-bottom"><span>© 2026 <a href="https://sophiaedulabs.com">Sophia Labs GmbH</a>, Zurich</span><span class="ft-lang"><a href="/fortbildungen/live/" lang="de" hreflang="de" onclick="try{localStorage.setItem('ot-lang','de')}catch(e){}" title="Deutsch" aria-label="Deutsch"><svg class="ft-globe" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.6 3.6 5.6 3.6 9s-1.2 6.4-3.6 9c-2.4-2.6-3.6-5.6-3.6-9S9.6 5.6 12 3z"/></svg></a></span></div>
     </div>
 </footer>
 

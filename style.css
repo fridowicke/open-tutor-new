@@ -347,5 +347,6 @@ a:hover {
 }
 
 /* The two languages, in the bottom row of the footer. */
-.ft-lang { letter-spacing: 0.02em; white-space: nowrap; }
-.ft-lang strong { font-weight: 600; color: var(--ink); }
+.ft-lang a { display: inline-flex; align-items: center; padding: 4px; margin: -4px; color: var(--muted); }
+.ft-lang a:hover { color: var(--ink); }
+.ft-globe { width: 16px; height: 16px; }
